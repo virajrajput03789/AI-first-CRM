@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+alembic
+pydantic
+langgraph
+langchain-groq
+groq
+python-dotenv
+psycopg2-binary
